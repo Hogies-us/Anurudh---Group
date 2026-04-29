@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="@string/tap_to_start"
+        android:textAlignment="center"
+        android:textColor="#3F51B5"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/textBarcodeReader"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:text="@string/barcode_reader"
+        android:textAlignment="center"
+        android:textColor="@color/black"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView" />
+
+    <ImageButton
+        android:id="@+id/buttonBarcodeReader"
+        android:layout_width="0dp"
+        android:layout_height="111dp"
+        android:layout_marginTop="0dp"
+        android:layout_marginStart="77dp"
+        android:layout_marginEnd="77dp"
+        android:background="?attr/selectableItemBackground"
+        android:contentDescription="@string/barcode_button_desc"
+        android:scaleType="centerInside"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/textBarcodeReader"
+        app:srcCompat="@drawable/barcode" />
+
+    <TextView
+        android:id="@+id/textContentReader"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:text="@string/content_reader"
+        android:textAlignment="center"
+        android:textColor="@color/black"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/buttonBarcodeReader" />
+
+    <ImageButton
+        android:id="@+id/buttonContentReader"
+        android:layout_width="0dp"
+        android:layout_height="111dp"
+        android:layout_marginTop="0dp"
+        android:layout_marginStart="77dp"
+        android:layout_marginEnd="77dp"
+        android:background="?attr/selectableItemBackground"
+        android:contentDescription="@string/content_button_desc"
+        android:scaleType="centerInside"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textContentReader"
+        app:srcCompat="@drawable/content" />
+
+    <TextView
+        android:id="@+id/textTextReader"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:text="@string/text_reader"
+        android:textAlignment="center"
+        android:textColor="@color/black"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/buttonContentReader" />
+
+    <ImageButton
+        android:id="@+id/buttonTextReader"
+        android:layout_width="0dp"
+        android:layout_height="111dp"
+        android:layout_marginTop="0dp"
+        android:layout_marginStart="77dp"
+        android:layout_marginEnd="77dp"
+        android:background="?attr/selectableItemBackground"
+        android:contentDescription="@string/text_button_desc"
+        android:scaleType="centerInside"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textTextReader"
+        app:srcCompat="@drawable/text" />
+
+    <Button
+        android:id="@+id/buttonListOfAnalysedImages"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="48dp"
+        android:layout_marginStart="66dp"
+        android:layout_marginEnd="66dp"
+        android:text="@string/list_of_analysed_images"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/buttonTextReader" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Group Assignment - Mobile Technologies</string>
+    <string name="tap_to_start">Tap an item below to start</string>
+    <string name="barcode_reader">Barcode Reader</string>
+    <string name="content_reader">Content Reader</string>
+    <string name="text_reader">Text Reader</string>
+    <string name="list_of_analysed_images">List of Analysed Images</string>
+    <string name="barcode_button_desc">Barcode Reader Button</string>
+    <string name="content_button_desc">Content Reader Button</string>
+    <string name="text_button_desc">Text Reader Button</string>
+    <string name="get_image_header">Get Image from Camera or Gallery</string>
+</resources>
